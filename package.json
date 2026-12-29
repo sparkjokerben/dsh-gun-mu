@@ -1,0 +1,51 @@
+{
+  "name": "@gooftoken/dsh-gun-mu",
+  "version": "0.1.1",
+  "description": "DeepSeek Harness plugin: adds the fixed gun-mu wording guidance to the system prompt.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sparkjokerben/dsh-gun-mu.git"
+  },
+  "homepage": "https://github.com/sparkjokerben/dsh-gun-mu#readme",
+  "icon": "./assets/icon.jpg",
+  "type": "module",
+  "engines": {
+    "node": ">=22.21.0",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "system-prompt",
+    "gun-mu"
+  ],
+  "exports": {
+    ".": "./src/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./assets/icon.jpg",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "locale",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "nx": {
+    "includedScripts": []
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:run": "node --test test/*.test.js",
+    "test:dist": "node ./scripts/smoke-entry.mjs"
+  }
+}

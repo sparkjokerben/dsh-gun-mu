@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Gun-mu wording",
+    "description": "Adds one fixed sentence to the system prompt defining \"滚木\" as nonexistent, blank, or empty, with examples for model output and user input including homophones. There are no settings, tools, or interface; disable the plugin to stop adding it."
+  }
+}

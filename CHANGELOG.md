@@ -1,0 +1,17 @@
+## 0.1.1 (2026-12-29)
+
+### 🚀 Features
+
+- **dsh-gun-mu:** 更换为裁剪后的肖像图标 ([939aeaf0f2](https://github.com/sparkjokerben/gooftoken/commit/939aeaf0f2))
+- **dsh-gun-mu:** 新增滚木系统提示词插件 ([a8050b243a](https://github.com/sparkjokerben/gooftoken/commit/a8050b243a))
+
+### 🩹 Fixes
+
+- **dsh-gun-mu:** 将中文名称统一为滚木插件 ([5c938a2784](https://github.com/sparkjokerben/gooftoken/commit/5c938a2784))
+- **dsh-gun-mu:** 精简图标并拉开笔触间距 ([4b0669e426](https://github.com/sparkjokerben/gooftoken/commit/4b0669e426))
+
+### ❤️ Thank You
+
+- sparkjokerben
+
+# Changelog
