@@ -1,6 +1,6 @@
 {
   "name": "@gooftoken/dsh-gun-mu",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "DeepSeek Harness plugin: adds the fixed gun-mu wording guidance to the system prompt.",
   "license": "Apache-2.0",
   "repository": {
