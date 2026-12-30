@@ -1,3 +1,13 @@
+## 0.1.3 (2026-12-30)
+
+### 🩹 Fixes
+
+- **dsh-gun-mu:** 放宽兼容上界到 DSH 0.4.x ([172b2d4248](https://github.com/sparkjokerben/gooftoken/commit/172b2d4248))
+
+### ❤️ Thank You
+
+- sparkjokerben
+
 ## 0.1.2 (2026-12-29)
 
 This was a version bump only for dsh-gun-mu to align it with other projects, there were no code changes.
