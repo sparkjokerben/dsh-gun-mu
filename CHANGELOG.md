@@ -1,3 +1,7 @@
+## 0.1.4 (2027-01-01)
+
+This was a version bump only for dsh-gun-mu to align it with other projects, there were no code changes.
+
 ## 0.1.3 (2026-12-30)
 
 ### 🩹 Fixes
